@@ -1,0 +1,7 @@
+/* Show the 200px app icon at (107, 42) in the supplied 443 × 312 screenshot. */
+.velora-mark {
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 26%;
+  background: #090909 url("velora-app.png") 44.03% 37.5% / 221.5% auto no-repeat;
+}
